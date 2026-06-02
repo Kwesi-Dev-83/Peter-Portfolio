@@ -1,4 +1,4 @@
-# Bad U's Web Dev — Portfolio Website
+# Pero's Web Dev — Portfolio Website
 **Author:** Peter Badu  
 **Contact:** peterbadu971@gmail.com | +971 50 877 0385  
 **Version:** 1.0
@@ -8,7 +8,7 @@
 ## Project Structure
 
 ```
-badus-webdev/
+Perogit -webdev/
 ├── index.html          ← Main HTML page (all sections)
 ├── css/
 │   └── style.css       ← All styles, colours, layout, responsive
